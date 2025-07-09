@@ -1,0 +1,12 @@
+import{p as n,r as s,h as a}from"./53SD24Bo.js";import{I as d}from"./CBfb21U4.js";import{_ as o}from"./CdDj0QY0.js";import"./CQFAgZBt.js";import"./CW7XI7eC.js";import"./DjjAK-6K.js";import"./Dy8JNKRE.js";import"./CTc8I4q_.js";import"./i6x99lwL.js";import"./8qvJZHeJ.js";import"./DDR_nNXr.js";import"./7RO02bE1.js";import"./DLI_fVEZ.js";import"./Con8hFj0.js";import"./DcbM18zS.js";import"./BaS3AvTX.js";import"./CCLATe4R.js";import"./ByUNkGcE.js";import"./CWgT_aSv.js";import"./jYandXpo.js";import"./okj3qyDJ.js";import"./NkAphqA9.js";import"./Mn_PTEFR.js";import"./DPQ4Q9AI.js";import"./BfdeyLLl.js";import"./BvPXkIAw.js";import"./BzG8UE0B.js";import"./C5PLrVqX.js";import"./B06vE1PI.js";import"./C7pQ13iT.js";import"./BIuMcD8F.js";import"./Ba-CZXN2.js";import"./Dikt30Wb.js";import"./C55IAKkn.js";import"./BDb6_-Cq.js";import"./DC8dDziD.js";import"./C1CozObO.js";import"./CvTWgA03.js";import"./DhTbjJlp.js";import"./CmQGyIXW.js";import"./B9Cuo1Ro.js";import"./BQrorSEU.js";import"./CO2uGCCp.js";import"./C9J-bVXg.js";import"./BJisWFFD.js";import"./k_GrwusZ.js";import"./2u3Jhts8.js";import"./Cjy74nev.js";import"./Cf3tBnzk.js";import"./DRNo1Hif.js";import"./Cx2pxZ_m.js";import"./DNpHcwBH.js";import"./E16xAMPi.js";import"./D8a-O5Dr.js";import"./DHD_dsWq.js";import"./Dg7J5JvN.js";import"./BfOqHzom.js";import"./C_1IvsJ3.js";import"./BQBCPFh2.js";import"./CA0dU-ZY.js";import"./D9kbKJnE.js";import"./hv6wouUH.js";import"./DLZeS3q4.js";import"./Bn5qHksL.js";import"./ijKwIk1T.js";import"./CMez9Bf1.js";import"../sb-preview/runtime.js";(function(){try{var r=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},p=new r.Error().stack;p&&(r._sentryDebugIds=r._sentryDebugIds||{},r._sentryDebugIds[p]="1b1437e7-f88a-4841-a665-d9d62a56bcb2",r._sentryDebugIdIdentifier="sentry-dbid-1b1437e7-f88a-4841-a665-d9d62a56bcb2")}catch{}})();const hr={title:"Components/VHeader/VHeaderDesktop",component:o},t={render:()=>({components:{VHeaderDesktop:o},setup(){return n(d,s(!1)),()=>a(o)}}),name:"Default"};var i,e,m;t.parameters={...t.parameters,docs:{...(i=t.parameters)==null?void 0:i.docs,source:{originalSource:`{
+  render: () => ({
+    components: {
+      VHeaderDesktop
+    },
+    setup() {
+      provide(IsSidebarVisibleKey, ref(false));
+      return () => h(VHeaderDesktop);
+    }
+  }),
+  name: "Default"
+}`,...(m=(e=t.parameters)==null?void 0:e.docs)==null?void 0:m.source}}};const vr=["Default"];export{t as Default,vr as __namedExportsOrder,hr as default};

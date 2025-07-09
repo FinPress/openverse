@@ -1,0 +1,11 @@
+import{h as l}from"./53SD24Bo.js";import{s as u}from"./CTc8I4q_.js";import{u as f,O as b}from"./CWgT_aSv.js";import{W as g}from"./C9SNoTZr.js";import{_ as o}from"./DLZeS3q4.js";import"./CQFAgZBt.js";import"./Dy8JNKRE.js";import"./7RO02bE1.js";import"./DDR_nNXr.js";import"./ByUNkGcE.js";import"./jYandXpo.js";import"./okj3qyDJ.js";import"./DjjAK-6K.js";import"./i6x99lwL.js";import"./8qvJZHeJ.js";import"./DLI_fVEZ.js";import"./Con8hFj0.js";import"./DcbM18zS.js";import"./BaS3AvTX.js";import"./CCLATe4R.js";import"./C55IAKkn.js";import"./BDb6_-Cq.js";import"./DC8dDziD.js";import"./C7pQ13iT.js";import"./BIuMcD8F.js";import"./C1CozObO.js";import"./CvTWgA03.js";import"./DhTbjJlp.js";import"./C_1IvsJ3.js";import"./Ba-CZXN2.js";import"../sb-preview/runtime.js";(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},a=new e.Error().stack;a&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[a]="5057fd30-3230-49c8-b303-82363bfce74a",e._sentryDebugIdIdentifier="sentry-dbid-5057fd30-3230-49c8-b303-82363bfce74a")}catch{}})();const U={title:"Components/VContentSwitcher/VSearchTypeButton",component:o,parameters:{height:"480px"},decorators:[g],argTypes:{searchType:{options:u,control:"select"},pressed:{control:"boolean"},showLabel:{control:"boolean"},onClick:{action:"click"}},args:{searchType:"all",pressed:!1,showLabel:!1}},c=e=>({components:{VSearchTypeButton:o},setup(){return f().toggleFeature("additional_search_types",b),()=>l(o,e)}}),r={render:c.bind({}),name:"Default"},t={render:c.bind({}),name:"Large pressed with text label",args:{pressed:!0,showLabel:!0}};var s,p,n;r.parameters={...r.parameters,docs:{...(s=r.parameters)==null?void 0:s.docs,source:{originalSource:`{
+  render: Template.bind({}),
+  name: "Default"
+}`,...(n=(p=r.parameters)==null?void 0:p.docs)==null?void 0:n.source}}};var i,m,d;t.parameters={...t.parameters,docs:{...(i=t.parameters)==null?void 0:i.docs,source:{originalSource:`{
+  render: Template.bind({}),
+  name: "Large pressed with text label",
+  args: {
+    pressed: true,
+    showLabel: true
+  }
+}`,...(d=(m=t.parameters)==null?void 0:m.docs)==null?void 0:d.source}}};const X=["Default","LargePressedWithTextLabel"];export{r as Default,t as LargePressedWithTextLabel,X as __namedExportsOrder,U as default};

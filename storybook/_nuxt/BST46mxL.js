@@ -1,0 +1,11 @@
+import{h as m,d as s}from"./53SD24Bo.js";import{u as d}from"./CWgT_aSv.js";import{_ as r}from"./Dg7J5JvN.js";import"./CQFAgZBt.js";import"./Dy8JNKRE.js";import"./7RO02bE1.js";import"./DDR_nNXr.js";import"./ByUNkGcE.js";import"./jYandXpo.js";import"./okj3qyDJ.js";import"./BfOqHzom.js";import"./C_1IvsJ3.js";import"./CTc8I4q_.js";import"./DjjAK-6K.js";import"./i6x99lwL.js";import"./8qvJZHeJ.js";import"./DLI_fVEZ.js";import"./Con8hFj0.js";import"./DcbM18zS.js";import"./BaS3AvTX.js";import"./CCLATe4R.js";import"./BQBCPFh2.js";import"./CA0dU-ZY.js";import"./CW7XI7eC.js";import"./D9kbKJnE.js";import"./CBfb21U4.js";import"./hv6wouUH.js";import"./DLZeS3q4.js";import"./Ba-CZXN2.js";import"./C1CozObO.js";import"./CvTWgA03.js";import"./BIuMcD8F.js";import"./DhTbjJlp.js";import"./C55IAKkn.js";import"./BDb6_-Cq.js";import"./DC8dDziD.js";import"./C7pQ13iT.js";import"./Bn5qHksL.js";import"./ijKwIk1T.js";import"./k_GrwusZ.js";import"./CMez9Bf1.js";import"../sb-preview/runtime.js";(function(){try{var e=typeof window<"u"?window:typeof global<"u"?global:typeof self<"u"?self:{},t=new e.Error().stack;t&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[t]="24aa5959-c60b-48f2-8457-7fe1f2e714ec",e._sentryDebugIdIdentifier="sentry-dbid-24aa5959-c60b-48f2-8457-7fe1f2e714ec")}catch{}})();const ee={title:"Components/VContentSwitcher/VSearchTypePopover",component:r,argTypes:{additionalTypes:{control:{type:"boolean"}},showLabel:{control:{type:"boolean"}}},parameters:{height:"480px"}},p=s({name:"VSearchTypePopoverWrapper",components:{VSearchTypePopover:r},props:{additionalTypes:{type:Boolean,default:!0},showLabel:{type:Boolean,default:!0}},setup(e){return d().toggleFeature("additional_search_types",e.additionalTypes?"on":"off"),()=>m(r,{showLabel:e.showLabel})}}),o={render:e=>({components:{VSearchTypePopoverWrapper:p},setup(){return()=>m(p,e)}}),name:"Default"};var a,n,i;o.parameters={...o.parameters,docs:{...(a=o.parameters)==null?void 0:a.docs,source:{originalSource:`{
+  render: args => ({
+    components: {
+      VSearchTypePopoverWrapper
+    },
+    setup() {
+      return () => h(VSearchTypePopoverWrapper, args);
+    }
+  }),
+  name: "Default"
+}`,...(i=(n=o.parameters)==null?void 0:n.docs)==null?void 0:i.source}}};const oe=["Default"];export{o as Default,oe as __namedExportsOrder,ee as default};
